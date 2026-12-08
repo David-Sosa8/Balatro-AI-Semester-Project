@@ -1,0 +1,10 @@
+ultralytics
+torch
+torchvision
+pillow
+opencv-python
+transformers
+accelerate
+huggingface_hub
+requests
+beautifulsoup4
