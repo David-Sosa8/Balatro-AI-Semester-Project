@@ -47,7 +47,7 @@ def evaluate(cards):
     if straight and flush:
         return 'Straight Flush', list(range(n))
     if top == 4:
-        return 'Four of a kind', by_size[0]
+        return 'Four of a Kind', by_size[0]
     if top == 3 and len(by_size) == 2 and len(by_size[1]) == 2:
         return 'Full House', list(range[n])
     if flush:
