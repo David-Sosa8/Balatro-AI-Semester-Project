@@ -160,6 +160,7 @@ ENV/
 env.bak/
 venv.bak/
 .semesterproject
+semesterproject/
 
 # Conda environments
 conda-meta/
