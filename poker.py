@@ -1,3 +1,5 @@
+# Gets the best hands from a list of cards in hand gotten from the classification model
+
 import re
 from itertools import combinations
 
